@@ -11,7 +11,7 @@
   },
   "G-code spyder": {
     "version": "5.0",
-    "sha256": "1c29b4c6b72d5c8d1d355ae66e531d4e58a8066d1cc5aa0e8beda438bd2ea326",
+    "sha256": "f07bbd979ec35d0240fd22cddeee6ddb51d886e276de51c2109d4bcaa500dda5",
     "file": "https://github.com/maverill88/spyder-external-updates/releases/download/external-latest/G-code.spyder.exe"
   },
   "File spyder": {
