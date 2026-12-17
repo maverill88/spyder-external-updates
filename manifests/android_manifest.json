@@ -1,0 +1,9 @@
+{
+  "ProdSpyder Android": {
+    "package": "com.delivery.scannerbridge",
+    "version": "1.2.0",
+    "version_code": 10200,
+    "sha256": "c42b5e21e04ee00a4f627fa5f6bb2f4a9dc62cd45075ab30c0851acbbd36c855",
+    "file": "https://github.com/maverill88/spyder-external-updates/releases/download/external-latest/ProdSpyder-Android-1.2.0.apk"
+  }
+}
