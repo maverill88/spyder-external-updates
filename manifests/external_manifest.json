@@ -1,7 +1,7 @@
 {
   "Delivery Spyder Shell": {
-    "version": "2.9.5.1",
-    "sha256": "0d4e19563d93bdb0f6c1e316c22ec280ec4e0bfc11e37e83bb2252bb82e7fd76",
+    "version": "2.9.7",
+    "sha256": "232b887cd22270b28c2ed2e4d5ad12070e5ea92cce827932cec6dc80c0c5a6ad",
     "archive": "https://github.com/maverill88/spyder-external-updates/releases/download/external-latest/DeliverySpyderShell-win-x64.zip"
   },
   "Update_spyder": {
